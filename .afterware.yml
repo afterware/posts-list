@@ -1,0 +1,18 @@
+schema_version: 1
+slug: posts-list
+name: Posts List — Afterware
+upstream:
+  source: https://wordpress.org/plugins/posts-list/
+  last_version: "0.4.2"
+  branch: upstream
+main_file: posts-list.php
+requires:
+  php: "8.3.28"
+  wp: "6.8.3"
+build:
+  include: [SOURCE.md]
+  exclude: [tests]
+  js: none
+tests:
+  php: ["8.3.28", "8.6.0"]
+  wp: ["6.8.3", "7.1.5"]

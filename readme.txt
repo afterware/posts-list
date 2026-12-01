@@ -1,10 +1,11 @@
 === Posts List ===
+Requires PHP: 8.3.28
 Contributors: wokamoto
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=9S8AJCY7XB8F4&lc=JP&item_name=WordPress%20Plugins&item_number=wp%2dplugins&currency_code=JPY&bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted
 Tags: archive, list, navigation, page, posts, short code
-Requires at least: 3.0
-Tested up to: 3.2.1
-Stable tag: 0.4.2
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 0.4.2.1
 
 Adds a posts (or pages) list of your blog pages (or posts) by entering the shortcode [posts-list].
 
@@ -44,7 +45,10 @@ Example display ONLY the title.
 * category : filtering category id
 
 
-== Changelog == 
+== Changelog ==
+
+= 0.4.2.1 =
+* Independent Afterware maintenance release; retains upstream attribution and functionality.
 
 **0.4.2 - Jun, 6, 2013**
 Support custom post.

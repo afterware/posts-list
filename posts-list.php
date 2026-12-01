@@ -1,9 +1,12 @@
 <?php
 /*
-Plugin Name: Posts List
+Plugin Name: Posts List — Afterware
+Requires PHP: 8.3.28
+Requires at least: 6.8.3
+Update URI: https://updates.afterware.io/posts-list
 Plugin URI: http://wppluginsj.sourceforge.jp/posts-list/
 Description: Adds a posts (or pages) list of your blog pages (not posts) by entering the shortcode [posts-list].
-Version: 0.4.2
+Version: 0.4.2.1
 Author: wokamoto
 Author URI: http://dogmap.jp/
 Text Domain: 
